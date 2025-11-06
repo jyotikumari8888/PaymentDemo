@@ -1,0 +1,14 @@
+D:\SVN\PaymentDemo\PaymentDemo\bin\Debug\net6.0\PaymentDemo.exe
+D:\SVN\PaymentDemo\PaymentDemo\bin\Debug\net6.0\PaymentDemo.deps.json
+D:\SVN\PaymentDemo\PaymentDemo\bin\Debug\net6.0\PaymentDemo.runtimeconfig.json
+D:\SVN\PaymentDemo\PaymentDemo\bin\Debug\net6.0\PaymentDemo.dll
+D:\SVN\PaymentDemo\PaymentDemo\bin\Debug\net6.0\PaymentDemo.pdb
+D:\SVN\PaymentDemo\PaymentDemo\obj\Debug\net6.0\PaymentDemo.GeneratedMSBuildEditorConfig.editorconfig
+D:\SVN\PaymentDemo\PaymentDemo\obj\Debug\net6.0\PaymentDemo.AssemblyInfoInputs.cache
+D:\SVN\PaymentDemo\PaymentDemo\obj\Debug\net6.0\PaymentDemo.AssemblyInfo.cs
+D:\SVN\PaymentDemo\PaymentDemo\obj\Debug\net6.0\PaymentDemo.csproj.CoreCompileInputs.cache
+D:\SVN\PaymentDemo\PaymentDemo\obj\Debug\net6.0\PaymentDemo.dll
+D:\SVN\PaymentDemo\PaymentDemo\obj\Debug\net6.0\refint\PaymentDemo.dll
+D:\SVN\PaymentDemo\PaymentDemo\obj\Debug\net6.0\PaymentDemo.pdb
+D:\SVN\PaymentDemo\PaymentDemo\obj\Debug\net6.0\PaymentDemo.genruntimeconfig.cache
+D:\SVN\PaymentDemo\PaymentDemo\obj\Debug\net6.0\ref\PaymentDemo.dll
